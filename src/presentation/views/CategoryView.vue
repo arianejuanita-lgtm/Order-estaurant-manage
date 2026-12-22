@@ -32,13 +32,13 @@ onMounted(() => {
 <template>
   <div class="min-h-screen bg-gray-50 flex flex-col font-sans text-gray-800">
     
-
+  
 
     <main class="flex-1 max-w-7xl w-full mx-auto px-6 py-8 flex flex-col gap-6">
       
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div class="flex flex-col gap-1">
-          <h2 class="text-2xl font-black text-gray-900 tracking-tight">Catalog Items</h2>
+          <h2 class="text-xl font-black text-gray-900 tracking-tight">Catalog Items</h2>
           <p class="text-xs text-gray-500">View and inspect your restaurant's classification elements.</p>
         </div>
 
