@@ -3,6 +3,14 @@ import { useRouter } from 'vue-router';
 import { UtensilsCrossed, Clock, MapPin, Phone, Star, ShieldCheck, Heart, Sparkles, ArrowRight } from 'lucide-vue-next';
 import Boutton from './comom/Boutton.vue';
 import InfoCard from './comom/InfoCard.vue';
+import { inject } from 'vue'
+import { keycloakKey } from '../../keycloak.ts'
+
+const keycloak = inject(keycloakKey)!
+const nom: string =
+  keycloak.tokenParsed?.name ?? keycloak.tokenParsed?.preferred_username ?? 'utilisateur'
+
+const sortir = () => keycloak.logout({ redirectUri: window.location.origin })
 
 const router = useRouter();
 
@@ -50,6 +58,11 @@ const features = [
 
 <template>
   <div class="min-h-screen bg-gray-50 flex flex-col font-sans text-gray-800">
+
+  <header>
+    <span>Bonjour {{ nom }}</span>
+    <button @click="sortir">Se déconnecter</button>
+  </header>
 
     <section class="relative bg-gradient-to-b from-amber-50/60 via-white to-gray-50 py-16 px-6 sm:px-12 flex flex-col items-center text-center overflow-hidden border-b border-gray-100">
       <div class="absolute -top-24 -left-24 w-96 h-96 bg-amber-200/30 rounded-full blur-3xl pointer-events-none"></div>
