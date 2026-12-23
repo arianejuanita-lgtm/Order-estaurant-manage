@@ -9,6 +9,7 @@ import { keycloakKey } from '../../keycloak.ts'
 const keycloak = inject(keycloakKey)!
 const nom: string =
   keycloak.tokenParsed?.name ?? keycloak.tokenParsed?.preferred_username ?? 'utilisateur'
+  
 
 const sortir = () => keycloak.logout({ redirectUri: window.location.origin })
 
