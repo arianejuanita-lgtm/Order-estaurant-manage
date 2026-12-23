@@ -28,7 +28,10 @@ coverage
 
 .eslintcache
 
+node_modules
+dist
 .env
+.env.local
 
 # Cypress
 /cypress/videos/
