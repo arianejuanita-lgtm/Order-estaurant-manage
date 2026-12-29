@@ -60,10 +60,10 @@ const features = [
 <template>
   <div class="min-h-screen bg-gray-50 flex flex-col font-sans text-gray-800">
 
-  <!-- <header>
+  <header>
     <span>Bonjour {{ nom }}</span>
     <button @click="sortir">Se déconnecter</button>
-  </header> -->
+  </header>
 
     <section class="relative bg-gradient-to-b from-amber-50/60 via-white to-gray-50 py-16 px-6 sm:px-12 flex flex-col items-center text-center overflow-hidden border-b border-gray-100">
       <div class="absolute -top-24 -left-24 w-96 h-96 bg-amber-200/30 rounded-full blur-3xl pointer-events-none"></div>
