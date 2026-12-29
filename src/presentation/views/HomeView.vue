@@ -6,12 +6,12 @@ import InfoCard from './comom/InfoCard.vue';
 import { inject } from 'vue'
 import { keycloakKey } from '../../keycloak.ts'
 
-// const keycloak = inject(keycloakKey)!
-// const nom: string =
-//   keycloak.tokenParsed?.name ?? keycloak.tokenParsed?.preferred_username ?? 'utilisateur'
+const keycloak = inject(keycloakKey)!
+const nom: string =
+  keycloak.tokenParsed?.name ?? keycloak.tokenParsed?.preferred_username ?? 'utilisateur'
   
 
-// const sortir = () => keycloak.logout({ redirectUri: window.location.origin })
+const sortir = () => keycloak.logout({ redirectUri: window.location.origin })
 
 const router = useRouter();
 
